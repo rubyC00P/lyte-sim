@@ -20,7 +20,7 @@ the LED matrix.
 | Test tracks | Six reference tracks synthesized in the browser: Beat, Synth, Country, Rock, Ambient, Slow jam. |
 | Audio file | Local audio or video file decoded by the browser. |
 | Microphone | Device microphone. |
-| Tab audio | Audio captured from another browser tab. Enable "Share tab audio" in the sharing dialog. Chrome and Edge (desktop) only. |
+| Tab audio | Audio captured from another browser tab. Enable "Share tab audio" in the sharing dialog. Chrome and Edge (desktop) only: Firefox and Safari can share a screen but not its sound, so there the page says so and the Microphone or Audio file inputs are the way in. |
 
 ## Controls
 
@@ -131,7 +131,7 @@ browser local storage.
 |---|---|
 | Simulator, test tracks, audio file | Current Chrome, Edge, Firefox, Safari (desktop and mobile) |
 | Microphone | As above. The page must be opened directly, not in an in-app browser. |
-| Tab audio | Chrome, Edge (desktop) |
+| Tab audio | Chrome, Edge (desktop). Not Firefox or Safari: they cannot capture tab audio |
 
 ## Copyright
 
