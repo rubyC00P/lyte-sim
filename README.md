@@ -26,13 +26,14 @@ the LED matrix.
 
 | Control | Function |
 |---|---|
-| PATTERN | Emulates the hardware button. Short press: next pattern. Long press: next palette. 4 s press: Auto. |
+| PATTERN, COLOR, AUTO | The console's three buttons: next pattern, next palette, pattern and palette back to Auto. |
 | Pattern | Auto or a fixed pattern. |
 | Palette | Auto or a fixed palette. |
 | Sensitivity | Input gain, 0.25x to 4x. |
 | Brightness | Output brightness. |
+| LED contrast | Output contrast, 0 (the design value) to 100. |
 | View | Display emulation: diffuser window and LED glow. |
-| Unit settings | Output contrast, 3-mirror kaleidoscope rendering, Smoke in Auto rotation, classic portal. |
+| Unit settings | 3-mirror kaleidoscope rendering: contrast and solid pieces. |
 
 ### URL Parameters
 
@@ -117,8 +118,8 @@ line.
 | Display | 64 x 64 RGB LED matrix, HUB75, 8-bit PWM per channel |
 | Controller | Dual-core 240 MHz microcontroller |
 | Audio input | MEMS digital microphone |
-| Controls | Push button, brightness and sensitivity knobs |
-| Enclosure | Walnut, smoked acrylic window |
+| Controls | Pattern, color and auto buttons; brightness and sensitivity knobs |
+| Enclosure | 3D-printed, wood-grain film, smoked acrylic window |
 
 ## Privacy
 
