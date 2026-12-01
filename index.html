@@ -30,8 +30,6 @@ button:hover{border-color:#3a3f47}
 button:focus-visible{outline:2px solid var(--dial);outline-offset:2px}
 button.on{background:#262b33;border-color:var(--lamp);color:var(--lamp)}
 button:disabled{opacity:.45;cursor:default}
-.console{font-family:var(--display);font-size:11px;letter-spacing:.16em;padding:12px 18px;border-radius:999px;user-select:none;-webkit-user-select:none}
-.console.down{background:var(--lamp);color:#1a1200}
 input[type=range]{accent-color:var(--lamp);flex:1;min-width:120px}
 .val{font-family:var(--mono);font-size:12px;color:var(--mute);min-width:48px;text-align:right;font-variant-numeric:tabular-nums}
 .hint{color:var(--mute);font-size:12px}
@@ -84,14 +82,11 @@ input[type=file]{display:none}
   </section>
 
   <section class="card" aria-label="Pattern and palette">
-    <div class="row"><button id="pattern" class="console" title="The console's PATTERN button: the next pattern.">PATTERN</button><button id="color" class="console" title="The console's COLOR button: the next palette.">COLOR</button><button id="auto" class="console" title="The console's AUTO button: pattern and palette back to Auto.">AUTO</button>
-      <span class="hint">The console's three buttons.</span></div>
     <div class="row"><span class="lbl">Pattern</span><span class="row" id="modes"></span></div>
     <div class="row"><span class="lbl">Palette</span><span class="row" id="pals"></span></div>
     <div class="row"><span class="lbl">Sensitivity</span><input id="sens" type="range" min="-2" max="2" step="0.01" value="0"><span class="val" id="sensV">1.00×</span></div>
     <div class="row"><span class="lbl">Brightness</span><input id="bri" type="range" min="0.2" max="1.6" step="0.01" value="1"><span class="val" id="briV">100%</span></div>
     <div class="row"><span class="lbl">LED contrast</span><input id="con" type="range" min="0" max="100" step="1" value="0"><span class="val" id="conV">0</span></div>
-    <div class="row"><span class="lbl">View</span><button id="smokedBtn" class="on" title="Emulates the smoked acrylic window.">Smoked window</button><button id="glowBtn" class="on" title="Emulates light bleed between LEDs.">Glow</button></div>
   </section>
 
   <section class="card" aria-label="Analysis">

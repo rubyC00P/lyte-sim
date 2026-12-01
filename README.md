@@ -26,13 +26,11 @@ the LED matrix.
 
 | Control | Function |
 |---|---|
-| PATTERN, COLOR, AUTO | The console's three buttons: next pattern, next palette, pattern and palette back to Auto. |
 | Pattern | Auto or a fixed pattern. |
 | Palette | Auto or a fixed palette. |
 | Sensitivity | Input gain, 0.25x to 4x. |
 | Brightness | Output brightness. |
 | LED contrast | Output contrast, 0 (the design value) to 100. |
-| View | Display emulation: diffuser window and LED glow. |
 | Unit settings | 3-mirror kaleidoscope rendering: contrast and solid pieces. |
 
 ### URL Parameters
